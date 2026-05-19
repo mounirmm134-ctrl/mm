@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="calculator">
+
+    <!-- SCREEN -->
+    <div class="screen">
+      <p class="expression" id="expression"></p>
+      <p class="result"     id="result">0</p>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+
+      <!-- صف 1 -->
+      <button class="btn-gray"   onclick="clearAll()">C</button>
+      <button class="btn-gray"   onclick="deleteLast()">⌫</button>
+      <button class="btn-gray"   onclick="addToExp('%')">%</button>
+      <button class="btn-orange" onclick="addToExp('/')">÷</button>
+
+      <!-- صف 2 -->
+      <button onclick="addToExp('7')">7</button>
+      <button onclick="addToExp('8')">8</button>
+      <button onclick="addToExp('9')">9</button>
+      <button class="btn-orange" onclick="addToExp('*')">×</button>
+
+      <!-- صف 3 -->
+      <button onclick="addToExp('4')">4</button>
+      <button onclick="addToExp('5')">5</button>
+      <button onclick="addToExp('6')">6</button>
+      <button class="btn-orange" onclick="addToExp('-')">−</button>
+
+      <!-- صف 4 -->
+      <button onclick="addToExp('1')">1</button>
+      <button onclick="addToExp('2')">2</button>
+      <button onclick="addToExp('3')">3</button>
+      <button class="btn-orange" onclick="addToExp('+')">+</button>
+
+      <!-- صف 5 -->
+      <button class="btn-wide" onclick="addToExp('0')">0</button>
+      <button onclick="addToExp('.')">.</button>
+      <button class="btn-orange" onclick="calculate()">=</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
